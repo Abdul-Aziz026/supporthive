@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Tickets/">
+    <Project Path="src/Tickets/SupportHive.Tickets.API/SupportHive.Tickets.API.csproj" />
+    <Project Path="src/Tickets/SupportHive.Tickets.Application/SupportHive.Tickets.Application.csproj" />
+    <Project Path="src/Tickets/SupportHive.Tickets.Domain/SupportHive.Tickets.Domain.csproj" />
+    <Project Path="src/Tickets/SupportHive.Tickets.Infrastructure/SupportHive.Tickets.Infrastructure.csproj" />
+  </Folder>
+</Solution>
